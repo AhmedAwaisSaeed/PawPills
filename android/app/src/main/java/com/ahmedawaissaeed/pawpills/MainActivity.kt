@@ -1,4 +1,4 @@
-package com.pawpills
+package com.ahmedawaissaeed.pawpills
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
