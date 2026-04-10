@@ -1,0 +1,53 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "done": "Done",
+    "add": "Add",
+    "confirm": "Confirm",
+    "back": "Back"
+  },
+  "today": {
+    "title": "Today",
+    "noPets": "No pets added yet",
+    "addPetPrompt": "Add your first pet to get started",
+    "noMedications": "No medications due today",
+    "allDone": "All done for today!",
+    "medicationsDue": "Medications Due",
+    "completed": "Completed"
+  },
+  "pet": {
+    "addPet": "Add Pet",
+    "petName": "Pet Name",
+    "species": "Species",
+    "breed": "Breed",
+    "weight": "Weight",
+    "dateOfBirth": "Date of Birth",
+    "dog": "Dog",
+    "cat": "Cat",
+    "other": "Other"
+  },
+  "medication": {
+    "addMedication": "Add Medication",
+    "medicationName": "Medication Name",
+    "dosage": "Dosage",
+    "frequency": "Frequency",
+    "time": "Time",
+    "startDate": "Start Date",
+    "notes": "Notes",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "custom": "Custom",
+    "history": "History",
+    "markAsDone": "Mark as Done",
+    "noHistory": "No history yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "notifications": "Notifications",
+    "language": "Language"
+  }
+}
